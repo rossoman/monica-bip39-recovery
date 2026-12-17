@@ -1,0 +1,25 @@
+# Rust build
+/monica_rs/target/
+/monica_rs/monica*
+
+# Результаты прогонов
+/results/
+/monica_rs/results/
+
+# Фоллбэк-батчи при сбое API
+failed_batches.txt
+
+# Личный список серверов
+servers.txt
+
+# Секреты центра (адрес, токен, целевой кошелёк) — не в репозиторий
+monica_gpu/deploy/center.env
+
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+
+# Prebuilt binaries (download from GitHub Releases)
+/bin/

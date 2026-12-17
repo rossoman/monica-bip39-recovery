@@ -1,0 +1,19 @@
+# Артефакты сборки
+/monica_gpu
+/build/
+*.o
+*.obj
+src/validate/kat
+src/validate/host_selftest
+
+# Вендорные EC-файлы, если когда-то возьмём VanitySearch/BitCrack (GPLv3).
+# Наша собственная реализация secp256k1_vendor.cu — в репозитории (не игнор).
+src/kernels/secp256k1/GPU*.h
+src/kernels/secp256k1/*.cuh.vendor
+
+# Результаты перебора
+/results/
+found.txt
+wallets.txt
+
+.DS_Store
