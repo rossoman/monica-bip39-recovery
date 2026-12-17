@@ -32,7 +32,10 @@ If Monica helped you get your coins back, consider supporting the project:
 | Coin | Address |
 |------|---------|
 | BTC  | `bc1qvlc3kjnrg760qzgsjqxzn23gerrararlq0gtxr` |
-| ETH / USDT (ERC-20) | `0x52ef63516b3a899b1de9ff2d8a01471fbbaf5fc7` |
+| ETH, USDT / USDC — ERC-20, BEP-20 (BSC), Polygon, Arbitrum, Base | `0x52ef63516b3a899b1de9ff2d8a01471fbbaf5fc7` |
+| USDT — TRC-20 (Tron), TRX | `TM7LEeLqwnxTh6JjAsSq9Vud16Zbh2geXH` |
+
+> Please double-check the network: send TRC-20 only to the `T…` address and EVM tokens only to the `0x…` address.
 
 ## License
 
