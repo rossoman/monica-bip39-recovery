@@ -31,8 +31,8 @@ If Monica helped you get your coins back, consider supporting the project:
 
 | Coin | Address |
 |------|---------|
-| BTC  | `BTC_ADDRESS_HERE` |
-| ETH / USDT (ERC-20) | `ETH_ADDRESS_HERE` |
+| BTC  | `bc1qvlc3kjnrg760qzgsjqxzn23gerrararlq0gtxr` |
+| ETH / USDT (ERC-20) | `0x52ef63516b3a899b1de9ff2d8a01471fbbaf5fc7` |
 
 ## License
 
